@@ -1,0 +1,9 @@
+{
+  "name": "Richard Gas Station at Tindahan — 3D & Blueprint",
+  "short_name": "Richard Gas 3D",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0b1422",
+  "theme_color": "#0b1422"
+}
